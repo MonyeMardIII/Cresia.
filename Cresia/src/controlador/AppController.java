@@ -21,7 +21,7 @@ import vista.MainView;
 public class AppController {
 
     // Cambia esta URL por el video corporativo real
-    private static final String URL_VIDEO = "https://www.youtube.com/";
+    private static final String URL_VIDEO = "https://www.youtube.com/watch?v=lFgwsthueOA";
 
     private final LoginView login = new LoginView();
     private final MainView principal = new MainView();
